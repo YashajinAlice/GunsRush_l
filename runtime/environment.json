@@ -1,0 +1,14 @@
+﻿{
+    "product":  "Guns Rush Local Launcher",
+    "builtAt":  "2026-08-18T17:11:27.8202332+08:00",
+    "platform":  "win-x64",
+    "launcherSelfContained":  true,
+    "nodeBundled":  false,
+    "patchersBundled":  true,
+    "powershell":  "Windows built-in",
+    "updateProtocol":  1,
+    "updateSignature":  "RSA-PSS-SHA256",
+    "updateActivation":  "staged-atomic-with-rollback",
+    "serviceAdapter":  "configurable",
+    "maintenanceHealth":  true
+}
